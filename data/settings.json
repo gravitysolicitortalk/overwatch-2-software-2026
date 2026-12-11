@@ -1,0 +1,15 @@
+{
+  "build": "49tp-59f897",
+  "stack": [
+    "java",
+    "typescript",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 828,
+  "rev": "g8ve-03dc"
+}
